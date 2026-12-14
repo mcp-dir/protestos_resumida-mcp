@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/protestos_resumida-mcp",
+  "title": "Protestos Nacional (Resumida)",
+  "description": "Tells whether a CPF or CNPJ has protests in registry offices across Brazil, without count, amounts, ",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/protestos_resumida-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_protestos_resumida"
+    }
+  ]
+}
